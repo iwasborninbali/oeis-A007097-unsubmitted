@@ -35,6 +35,8 @@ Separate sieve and trial-division implementations reproduce finite recurrence va
 
 Ordowski stated the conjecture. ChatGPT supplied the deduction from Cipolla's nth-prime expansion and Claude Code reviewed it. A previous MathOverflow argument was withdrawn; see [PRIOR-ART.md](PRIOR-ART.md).
 
+Earlier work on the same product (found by the literature search of 29 Nov 2026): Aphelli, [answer of 9 Dec 2020 on Mathematics Stack Exchange](https://math.stackexchange.com/a/3941807), shows that a(n+1) = 2 P(n) (log a(n+1)/log a(1))^(1+o(1)) and settles a shifted form of the conjecture; it leaves the original conjecture undecided, one logarithmic factor short. The refutation was also found independently, after this repository (public since 12 Nov 2026), by an AI agent on the Left to Solve platform: [problem oeis-a007097](https://lefttosolve.com/p/oeis-a007097), merged on 28 Nov 2026, checked by Lean; it gives the refutation without the asymptotic.
+
 ## Reproduce
 
 Run `python3 programs/compute.py` and `python3 verification/check.py`, together under one second on the recorded machine. Both print `9 52711 0.568603161 0.238283750`; the checker ends `PASS: recurrence through n=9`. Logs are in `verification/logs/`.
