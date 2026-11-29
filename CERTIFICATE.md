@@ -36,6 +36,12 @@ and t(n+1) <= 2 t_n) and telescopes, so log D_n converges with error O(1/t_n). T
 of the nth prime (Cipolla 1902, as cited by Axler 2019). Verdict: correct. The referee's presentation remarks (domain of
 log t_n for small n, the omitted cancellation, the Taylor bookkeeping) are noted and do not affect the result.
 
+29 November 2026 (the guide, on the lab's server, before submission): the proof read again step by step, with the same
+conclusion; `python3 programs/compute.py` rerun (its output equals `verification/logs/producer.txt`; on this machine it
+runs to n = 10, a(10) = 648391) and `python3 verification/check.py` rerun (PASS: recurrence through n = 9). The live
+entry (revision #212 of 7 Feb 2026) still states Ordowski's conjecture as a conjecture. Searches repeated: see
+`PRIOR-ART.md`.
+
 ## Verdict
 
 complete — the asymptotic is proved (read independently by the guide and by a separate referee) from the classical

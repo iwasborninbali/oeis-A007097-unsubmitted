@@ -10,3 +10,16 @@ arXiv:1706.03651) and Cipolla's expansion supply the analytic input; Broughan an
 prime-indexed primes but not this product. No earlier proof or disproof was found on OEIS, arXiv, MathOverflow, Math
 Stack Exchange or through web-indexed zbMATH queries; the search is not exhaustive.
 
+
+## Search of 29 November 2026 (the guide, before submission)
+
+- OEIS: `https://oeis.org/search?q=id:A007097&fmt=text`, revision #212 of 7 Feb 2026: the conjecture of 26 Mar 2015 is
+  still there as a conjecture; no comment or link about a proof or disproof.
+- MathOverflow 357765 (read through the Stack Exchange API): no answer; last activity 10 Feb 2021; the comments of
+  9 and 10 Dec 2020 record that the earlier disproof claim was wrong and that the note "disproved" was removed from the
+  OEIS entry.
+- Stack Exchange API searches for "A007097", "Ordowski conjecture", "primeth recurrence" on Mathematics and on
+  MathOverflow: one more question about the sequence, Mathematics 4119019 (27 Apr 2021, growth rate of a(n) by a
+  numerical fit); it does not touch the product of logarithms. Nothing else on the conjecture.
+- arXiv API, `all:"primeth recurrence" OR all:A007097`: no result (the API searches titles and abstracts only).
+- Not searched: MathSciNet, zbMATH. The search is not exhaustive.
