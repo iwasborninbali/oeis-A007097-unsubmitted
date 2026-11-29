@@ -3,7 +3,7 @@
 <!-- oeis-status:begin -->
 **OEIS status: not submitted** (lab registry, 29 Nov 2026).
 
-- [A007097](https://oeis.org/A007097), conjecture of Mar 26 2015 false; corrected asymptotic: **verified** (2026-11-29: pre-submission checks done by the guide (proof, programs, live entry, prior art)). Certificate: complete.
+- [A007097](https://oeis.org/A007097), conjecture of Mar 26 2015 false; corrected asymptotic: **verified** (2026-11-29: literature search (LITERATURE-SEARCH.md): partly-known. Refutation: ours (public 12 Nov 2026) and, independently, a Lean-checked one on Left to Solve (28 Nov 2026); Aphelli, MSE answ). Certificate: complete.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
