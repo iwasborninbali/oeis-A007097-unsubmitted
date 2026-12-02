@@ -1,7 +1,7 @@
 # OEIS A007097: logarithmic product asymptotic (not yet submitted)
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted** (lab registry, 1 Dec 2026).
+**OEIS status: not submitted** (lab registry, 2 Dec 2026).
 
 - [A007097](https://oeis.org/A007097), conjecture of Mar 26 2015 false; corrected asymptotic: **verified** (2026-11-29: literature search (LITERATURE-SEARCH.md): partly-known. Refutation: ours (public 12 Nov 2026) and, independently, a Lean-checked one on Left to Solve (28 Nov 2026); Aphelli, MSE answ). Certificate: complete.
 
